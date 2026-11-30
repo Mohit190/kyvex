@@ -1,7 +1,9 @@
 
 import React,{useEffect,useMemo,useState}from'react';
 import{LayoutDashboard,Users,MapPinned,ClipboardList,CalendarDays,Settings,Bell,Search,Plus,ArrowUpRight,Activity,CheckCircle2,Clock3,AlertTriangle,Menu,X,ChevronDown,Download,MoreHorizontal,MapPin,FileText,Radio,ShieldCheck,Zap,Command,Bot,Sparkles,BrainCircuit,Workflow,RefreshCw,TrendingUp,Check,Play,Pause,Target,ChartNoAxesCombined,FolderOpen,ClipboardCheck,MessageSquareText,Send,Paperclip,Filter,CalendarCheck,LockKeyhole,Database,ChevronRight,ExternalLink,CircleHelp,FileSpreadsheet,ScanEye,Timer,UserCheck}from'lucide-react';
-const API='http://127.0.0.1:8000';
+const API=(
+  import.meta.env.VITE_API_URL || "http://localhost:8000"
+).replace(/\/$/, "") + "/api";
 const nav=[['Overview',LayoutDashboard],['AI Command Center',Bot],['Field team',Users],['Live operations',MapPinned],['Issue reports',ClipboardList],['Events & calendar',CalendarDays],['Compliance & audit',ClipboardCheck],['Resource library',FolderOpen]];
 const agents=[{name:'Issue Triage Agent',desc:'Classifies incoming service reports and suggests a review queue.',runs:128,rate:'98.4%',state:'Operational',color:'purple'},{name:'Daily Reporting Agent',desc:'Builds structured summaries from verified operational activity.',runs:76,rate:'99.1%',state:'Running',color:'mint'},{name:'Data Quality Agent',desc:'Checks duplicate records, missing fields and inconsistent entries.',runs:54,rate:'97.8%',state:'Queued',color:'amber'},{name:'Field Coordination Agent',desc:'Highlights pending check-ins and operational hand-off gaps.',runs:203,rate:'99.6%',state:'Operational',color:'blue'}];
 const docs=[['Field Operations SOP','PDF · 2.4 MB','Updated Nov 16, 2026','Approved'],['Incident Reporting Guide','PDF · 1.1 MB','Updated Nov 12, 2026','Approved'],['Staff Safety Checklist','DOCX · 420 KB','Updated Nov 10, 2026','Review'],['Data Handling Policy','PDF · 860 KB','Updated Nov 08, 2026','Approved']];
