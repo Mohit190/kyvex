@@ -1,1 +1,4 @@
-fastapi\nuvicorn[standard]\npydantic\n
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
